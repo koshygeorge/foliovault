@@ -1,0 +1,6 @@
+{
+  "name": "FolioVault",
+  "description": "Completely offline local PDF and document workbench for compression, merging, splitting, password unlocking, Word/PowerPoint conversion, table-to-Excel extraction, and scanned OCR with zero data retention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

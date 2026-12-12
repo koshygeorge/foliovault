@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' blob: data:; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' blob: data:;"
+    />
+    <title>FolioVault — Offline PDF &amp; Document Workbench</title>
+    <meta
+      name="description"
+      content="Completely offline local PDF and document workbench for compression, merging, splitting, password unlocking, Word/PowerPoint conversion, table-to-Excel extraction, and scanned OCR with zero data retention."
+    />
+    <meta property="og:title" content="FolioVault — Offline PDF &amp; Document Workbench" />
+    <meta
+      property="og:description"
+      content="Completely offline local PDF and document workbench with zero internet transmission and zero persistent storage."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
